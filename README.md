@@ -10,4 +10,5 @@
 loca: docks . love my wife ›    i block freely, not point in trying to get me to do otherwise. 
 𓏼 c+h for sure, im usually semi-afk or oftenly off-tab, very sorry for that 
 
-![Demo]([URL-to-your-GIF](https://i.pinimg.com/originals/5d/ec/42/5dec425dc960fcbbbc65b205dd8db60f.gif)
+![Demo][(https://media.giphy.com/media/aUovxH8Vf9qDu/giphy.gif](https://i.pinimg.com/originals/5d/ec/42/5dec425dc960fcbbbc65b205dd8db60f.gif)
+
