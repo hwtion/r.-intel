@@ -2,6 +2,6 @@
 
 𝗍𝗈𝗇𝗒 / 𝖽𝗈𝗆
 
+[Alt Text](https://i.gifer.com/O1SC.mp4))
 
-.  [Alt Text](https://i.gifer.com/O1SC.mp4))
 𝗁𝖾 / 𝗁𝗂𝗆
