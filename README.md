@@ -2,6 +2,11 @@
 
 𝗍𝗈𝗇𝗒 / 𝖽𝗈𝗆
 
-![Alt Text](https://i.gifer.com/O1SC.mp4)
 
-𝗁𝖾 / 𝗁𝗂𝗆
+
+  𝗁𝖾 / 𝗁𝗂𝗆
+───────────────────────────────────
+
+loca: docks . love my wife ›    i block freely, not point in trying to get me to do otherwise. 
+𓏼 c+h for sure, im usually semi-afk or oftenly off-tab, very sorry for that 
+![Description]([URL-to-your-GIF](https://i.pinimg.com/originals/5d/ec/42/5dec425dc960fcbbbc65b205dd8db60f.gif))
